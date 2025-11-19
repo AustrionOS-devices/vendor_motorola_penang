@@ -3110,6 +3110,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/penang/proprietary/recovery/root/vendor/firmware/djn_novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/djn_novatek_ts_fw.bin \
     vendor/motorola/penang/proprietary/recovery/root/vendor/firmware/djn_novatek_ts_mp:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/djn_novatek_ts_mp \
     vendor/motorola/penang/proprietary/recovery/root/vendor/firmware/focaltech_ts_fw_csot.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_csot.bin \
+    vendor/motorola/penang/proprietary/recovery/root/vendor/firmware/focaltech-csot-ft8057-05-0000-penang.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/ffocaltech-csot-ft8057-05-0000-penang.bin \
     vendor/motorola/penang/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/motorola/penang/proprietary/vendor/etc/acdbdata/Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Bluetooth_cal.acdb \
     vendor/motorola/penang/proprietary/vendor/etc/acdbdata/General_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/General_cal.acdb \
@@ -3221,6 +3222,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/penang/proprietary/vendor/firmware/djn_novatek_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/djn_novatek_ts_fw.bin \
     vendor/motorola/penang/proprietary/vendor/firmware/djn_novatek_ts_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/djn_novatek_ts_mp.bin \
     vendor/motorola/penang/proprietary/vendor/firmware/focaltech_ts_fw_csot.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_ts_fw_csot.bin \
+    vendor/motorola/penang/proprietary/vendor/firmware/focaltech-csot-ft8057-05-0000-penang.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/ffocaltech-csot-ft8057-05-0000-penang.bin \
     vendor/motorola/penang/proprietary/vendor/lib64/camera/com.qti.sensormodule.mot_penang_ov02b10_aw_sunwin.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mot_penang_ov02b10_aw_sunwin.bin \
     vendor/motorola/penang/proprietary/vendor/lib64/camera/com.qti.sensormodule.mot_penang_ov02b10_ti_sunwin.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mot_penang_ov02b10_ti_sunwin.bin \
     vendor/motorola/penang/proprietary/vendor/lib64/camera/com.qti.sensormodule.mot_penang_s5k4h7_tsp_ff.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mot_penang_s5k4h7_tsp_ff.bin \
